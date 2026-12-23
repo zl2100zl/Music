@@ -1,6 +1,6 @@
 {
   "versionCode": 46,
-  "versionName": "2.35",
+  "versionName": "2.36",
   "apkUrl": "https://raw.githubusercontent.com/zl2100zl/Music/main/app.apk",
   "changelog": "1. 新增远程更新\n2. 关于页可检查更新\n3. 五平台聚合、无损 FLAC、多任务下载",
   "sha256": "48fd27379d7f067a68677b26d6fadd112e90bf7bbc7e1b24c409ebad5cf6df19"
